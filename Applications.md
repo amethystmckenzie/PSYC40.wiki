@@ -3,9 +3,25 @@
 # Applications of HCP
 
 <code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Potential</a></code> | <code><a href="FAQ">FAQ</a></code>
-<br><br>
+
+<br>
+
+**Contents of Page**
+
+[Understanding and Diagnosing Neurological and Psychiatric Disorders](#understanding-and-diagnosing-neurological-and-psychiatric-disorders)
+  
+[Reduced DMN connectivity](#Reduced-default-mode-network-DMN-connectivity) [Reward Impairments in MDD](#Impairments-of-reward-circuits-in-depressed-and-anxious-adolescents-predict-symptom-trajectories)
+[Early Psychosis](#Data-driven-connectome-wide-analysis-identifies-psychosis-specific-brain-correlates-of-fear-and-anxiety)
+[SCZ Subtypes](#Two-neurostructural-subtypes-results-of-machine-learning-on-brain-images-from-4291-individuals-with-schizophrenia)
+
+[Studying Brain Development and Aging](#Studying-Brain-Development-and-Aging)
+
+[Advancing Research in Alzheimer’s and Epilepsy](#Advancing-Research-in-Alzheimers-and-Epilepsy)
+
+[Open-Access Repository](#Open-Access-Repository)
 
 ![5919_cd755a6c6b699f3262bcc2aa46ab507e](https://github.com/user-attachments/assets/f4ab9b59-031c-4842-b8e6-2cffc34b1365)
+
 
 There's so many applications of HCP that it's hard to know where to start. So, I'll begin with my favourite:
 
