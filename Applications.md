@@ -42,11 +42,48 @@ Four HCP [studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8727513/) have used 
 
 You can find all other HCP studies related to human diseases [here](https://www.humanconnectome.org/disease-studies). It was difficult for me to choose only these 4 but I can't go through them all so trust me...it's worth looking into!
 
+<div align="center">
+
 ## Studying Brain Development and Aging
+Some of these projects are still on-going so I'll just describe how they are using HCP practically 👍🏽 
+</div>
 
-## Advancing Research in Neurological Conditions
+- Changes in brain structure and function are a natural part of aging. Over the past decade, much of the research has focused on brain structure in age-related disorders. But studies on the healthy aging of brain circuits—and how this varies across individuals—are still surprisingly limited.
+- With new technologies developed through the Human Connectome Project’s work with healthy young adults, we’re now able to explore how the brain typically ages and how connections evolve in mature and older adults. This data will be openly shared, so researchers can continue to learn from it for years to come (this is something I'm going to circle back to). Understanding brain aging in healthy adults will also give us valuable insight into how these patterns differ in conditions like dementia or major depression, where brain wiring is affected!
 
-## Enhancing Precision Medicine
+> The ultimate goal of the HCP-Aging Study is to gather knowledge we can use to support our well-being as we grow older. You can click [here](https://www.humanconnectome.org/study/hcp-lifespan-aging) to receive more information. 
+
+
+<div align="center">
+
+## Advancing Research in Alzheimer’s and Epilepsy
+
+</div>
+
+> ### The Epilepsy Connectome Project (ECP)
+([ECP](https://www.humanconnectome.org/study/epilepsy-connectome-project)) aims to understand why some epilepsy patients respond well to anticonvulsant therapy, while others experience uncontrolled seizures and progressive brain dysfunction. Focusing on temporal lobe epilepsy (TLE), the most common form in adults, the project employs advanced imaging techniques (that we discussed..remember..) to map structural and functional brain connections. By analysing these connections, researchers can identify patterns associated with seizure control and cognitive decline, leading to improved treatments for refractory epilepsy! (My thesis research is actually related to this).
+
+<div align="center">
+
+This [study](https://www.nature.com/articles/srep23153) gives a lot of great specifics 
+
+<img src="https://github.com/user-attachments/assets/713eef18-0565-4a0f-91c7-ce913f5037b9" width="800">
+
+</div>
+
+> ### Alzheimer's Disease Connectome Project (ADCP)
+
+The [ADCP](https://www.humanconnectome.org/study/alzheimers-disease-connectome-project) collects data from participants ranging from cognitively healthy individuals to those with Alzheimer's-related dementia. The goal is to develop technology to accurately stage Alzheimer's disease across its full progression on an individual basis--which is revolutionary! By applying the HCP data collection protocols, the project has created detailed maps of brain connectivity changes associated with Alzheimer's, enhancing understanding of disease mechanisms and aiding in early diagnosis and intervention strategies. 
+
+<div align="center">
+
+This [study](https://www.nature.com/articles/s41582-021-00529-1) gives a lot of great specifics too!
+
+<img src="https://github.com/user-attachments/assets/cf82415f-c5ef-4c64-8a70-601146bc9898" width="400">
+<img src="https://github.com/user-attachments/assets/41b82b78-d495-4b77-855c-b07fcf5491f8" width="400">
+</div>
+
+
 
 
 # Implications of HCP 
