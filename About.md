@@ -39,7 +39,7 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 </div>
 
 > ### **Structural MRI**
-- The HCP uses high-resolution T1-weighted (1) and T2-weighted scans (2), which are typically used to obtain clear images of brain anatomy. These sequences help map gray matter, white matter, and cerebrospinal fluid regions. Standardised structural MRI sequences ensure consistency in spatial resolution, contrast, and signal-to-noise ratio.
+- The HCP uses high-resolution T1-weighted (1) and T2-weighted scans (2), which are typically used to obtain clear images of brain anatomy. These sequences help map grey matter, white matter, and cerebrospinal fluid regions. Standardised structural MRI sequences ensure consistency in spatial resolution, contrast, and signal-to-noise ratio.
 
 <div align="center">
 
