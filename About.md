@@ -38,13 +38,13 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 
 - dMRI is a non-invasive neuroimaging technique that utilises the movement (or "diffusion") of water molecules within tissues to generate images. Water molecules in the brain move along pathways in predictable ways (depending on the tissue’s structure). By measuring how water diffuses, dMRI gives us insight into the brain’s microstructural properties.
 
-![Image-of-Diffusion-weighted-imaging-DWI-of-the-brain jpg copy](https://github.com/user-attachments/assets/338b83bd-3c7d-4e5d-9d13-c4816b1f338a)
-
+<div align="center">
+<img src="https://github.com/user-attachments/assets/338b83bd-3c7d-4e5d-9d13-c4816b1f338a" width="800">
+</div>
 
 - dMRI reveals the microstructural organization of brain tissues, including the density, integrity, and direction of white matter tracts.By tracing these white matter pathways, researchers can create a map of the brain’s structural connectome. This "wiring diagram" illustrates how different areas are connected, providing a foundation for understanding how signals travel and how brain architecture relates to function.
 
 - DTI is a specific type of dMRI. It is the most common and foundational dMRI technique, using a mathematical model (a "tensor") to represent the directional movement of water molecules. 
-
 
 
 > ### **Functional MRI**
@@ -59,6 +59,7 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 ![812064135b8141d48e1881dd6c7900e5 png copy](https://github.com/user-attachments/assets/c2d37614-899b-4c17-9419-3c95d7f0c16b)
 
 </div>
+
 Together, these imaging techniques provide a pretty comprehensive map of the brain's structure and function, giving us a view of both the "hardware" (the structural pathways) and the "software" (the active networks) of brain connectivity. By combining dMRI and fMRI, the HCP can capture the brain’s physical connections and the functional dynamics that emerge from those connections! (cool, right?)
 
 <div align="center">
@@ -80,8 +81,8 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 - **Neuroimaging Data**: The core of HCP data collection which we went over above (dMRI + fMRI). 
 - **Cognitive Data**: Alongside brain imaging, the HCP collects data on each participant’s cognitive abilities and behaviour to understand how brain structure and function relate to individual differences in thinking and personality. Some of these tests include:
   - **Memory**: Participants are asked to remember sequences or items over short periods. 
-    - verbal memory (e.g., recalling words or stories)
-    - visual memory tasks (e.g., remembering images or spatial arrangements)
+    - Verbal memory (e.g., recalling words or stories)
+    - Visual memory tasks (e.g., remembering images or spatial arrangements)
 
   - **Attention**: Participants might complete tasks that require sustained focus over time or selective attention tasks where they respond to specific stimuli while ignoring distractions. 
     - Continuous performance tasks (CPT) 
@@ -98,4 +99,53 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 - **Personality and Behaviour**: The HCP also includes self-reported surveys on personality traits, emotional states, and lifestyle factors (i.e. sleep, exercise, diet, substance use), providing insight into how brain connectivity might correlate with personality and behavioural tendencies.
 - **Genetic Data**: In some cases, the HCP collected genetic information from participants. This data allows researchers to study potential links between genetic variations, heritability and brain connectivity--how might genetics influence brain structure and function?
 
+> ### Data Processing
+- Each participant undergoes several imaging sessions, ensuring that high-quality, high-resolution data is collected. The sessions can take several hours, and participants are often scanned multiple times to increase reliability.
+  - **Task-Based fMRI**: During fMRI scans, participants perform specific cognitive tasks such as the ones listed above. These tasks activate different brain networks, helping researchers understand which areas of the brain work together for different functions.
+  - **Resting-State fMRI**: Participants are also scanned at rest (with no specific task), which reveals the brain’s default functional networks. Resting-state fMRI is important for mapping _intrinsic_ connectivity patterns that represent the brain’s baseline functional organisation.
+
+> ### Data Quality Control
+- The HCP uses standardised imaging protocols (MRI, dMRI, fMRI) and rigorous data collection procedures to ensure consistency and accuracy. This makes it easier for researchers worldwide to compare results and conduct reproducible studies.
+
+- Raw imaging data is preprocessed (e.g., motion correction, spatial alignment, etc.) before being shared to ensure quality and consistency. Preprocessed data is easier for researchers to analyse and integrate into computational models
+
+`Why is this needed?`
+- Motion can blur and distort MRI images, so standardised protocols often include motion correction algorithms. These algorithms detect and adjust for participant movement, aligning all images in a time series to reduce artifacts.
+- Data from sessions with excessive motion that cannot be corrected may be excluded based on set thresholds for head movement.
+
+`What else can help preserve the quality of collected data?`
+- Software tools like [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/) (FMRIB Software Library), [SPM](https://www.fil.ion.ucl.ac.uk/spm/) (Statistical Parametric Mapping), and the HCP-specific [HCP Pipelines](https://www.humanconnectome.org/software/hcp-mr-pipelines) are often used to preprocess raw MRI data. 
+  - These pipelines apply standardised steps such as motion correction, brain extraction (skull-stripping), normalisation to standard brain templates, and smoothing (which we should be somewhat familiar with now after project 2!)
+  - Data is often transformed to fit a standardised template, such as the **MNI (Montreal Neurological Institute) template** (viewed below), to align brain structures across participants. This standardisation allows for easier comparison and group analysis.
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/4be205cc-418e-436a-b752-1e19de786b82" width="800">
+
+</div>
+
+- Magnetic field inhomogeneities (lack of uniformity) can distort images, especially in fMRI and dMRI. **Field maps** measure these inhomogeneities and are used to correct distortions during preprocessing.
+
+- **Gradient nonlinearity** correction adjusts for other distortions made by scans, ensuring that the images are spatially accurate.
+
+- **Signal-to-Noise Ratio (SNR)** thresholds are often set to ensure sufficient image quality. Data with an SNR below a certain level may be flagged for review or discarded.
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/48661f68-2eb1-40fe-9c29-339bfa7adf03" width="800">
+
+</div>
+
+
+- MRI data can also be affected by scanner noise or physiological artifacts (like heartbeat or breathing). Techniques like **Independent Component Analysis (ICA)** are used in fMRI preprocessing to identify and remove noise components that don’t correspond to brain activity.
+
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/d594d950-9edd-4d25-8b74-b24b97cefce1" width="800">
+
+</div>
+
+- After all this scanning...data is run through automated QC checks that flag issues like low contrast, motion artifacts, and alignment errors. These checks help identify problematic datasets that might require manual review or re-scanning.
+- Trained technicians or researchers may also manually inspect the data for issues missed by automated checks. Visual inspection of slices can identify distortions or artifacts not detected algorithmically.
+- In some cases, repeat scans are performed on a subset of participants to assess reproducibility. This involves scanning the same participant multiple times to ensure that the measurements are consistent, which helps validate the reliability of the imaging protocols (me when I employ the scientific method).
 
