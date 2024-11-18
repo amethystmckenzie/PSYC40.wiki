@@ -1,6 +1,6 @@
 <div align="center">
   
-# About The Human Connectome Project
+# About The HCP
 
 <code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="FAQ">FAQ</a></code>
 <br><br>
