@@ -1,8 +1,0 @@
-<div align="center">
-
-# The Future of HCP
-
-<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Future</a></code> | <code><a href="FAQ">FAQ</a></code>
-<br><br>
-
-</div>
