@@ -13,9 +13,7 @@ The HCP ultimately aims to gain deeper understanding into how the brain is organ
 
 <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/8f19d46c-f519-427a-b388-af34857fd2a9" alt="unnamed" width="250>"/>
-<img src="https://github.com/user-attachments/assets/081b647b-ee4f-4cde-a921-71140d13496d" alt="unnamed" width="350>"/>   
-<img src="https://github.com/user-attachments/assets/8d6b38cb-33cc-49c3-bd75-428ab44db7c1" alt="named" width="300"/>
+<img src="https://github.com/user-attachments/assets/081b647b-ee4f-4cde-a921-71140d13496d" alt="unnamed" width="800>"/>   
 </p>
 </div>
 
