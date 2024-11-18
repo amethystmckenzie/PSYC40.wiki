@@ -2,7 +2,7 @@
   
 # About The Human Connectome Project
 
-<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Future</a></code> | <code><a href="FAQ">FAQ</a></code>
+<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="FAQ">FAQ</a></code>
 <br><br>
 
 HCP is all about mapping the brain's complex network of connections to reveal how different regions work together to shape thoughts, behaviours and cognitive functions that truly mirror the brain’s architecture. By integrating neuroscience, computer science, and advanced data analysis & imaging technology, HCP is creating a comprehensive "wiring diagram" of the brain. But this isn't just about mapping structures—it’s about understanding how these connections work in real time. To me, this is the ultimate goal of computational neuroscience—to model and replicate the mind in order to better understand it. 
