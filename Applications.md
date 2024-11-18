@@ -101,6 +101,8 @@ This [study](https://www.nature.com/articles/s41582-021-00529-1) gives a lot of 
 <img src="https://github.com/user-attachments/assets/41b82b78-d495-4b77-855c-b07fcf5491f8" width="400">
 
 
+- The HCP has mapped the brain connectivity of healthy young adults, which is why it has this reference for 'normal' brain function. I wonder if this will ever truly be a representative enough to act as a reliable control though? (what determines 'normal'?). Just something to think about!
+
 # Open-Access Repository
 _A powerful educational and training resource_
 </div>
