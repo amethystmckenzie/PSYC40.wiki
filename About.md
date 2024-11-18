@@ -8,14 +8,26 @@ _As Professor Granger quoted our first day of class:_
 
 `If we understand our own brains, perhaps we can outperform them.`
 
+
 ***
 **Contents of Page**
 
-[Mapping the Connectome](#mapping-the-connectome-structural-and-functional-networks)
+[Mapping the Connectome:](#mapping-the-connectome-structural-and-functional-networks)
+  
+  [Structural MRI](#structural-mri)
+  [Diffusion MRI](#diffusion-mri)
+  [Functional MRI](#functional-mri)
 
+--
 
-[Data Collection](#data-collection)
+[Data Collection:](#data-collection)
+
+  [Extensive Participant Data](#extensive-participant-data)
+  [Data Processing](#data-processing)
+  [Data Quality Control](#data-quality-control)
+
 ***
+
 
 
 ![Picture 13](https://github.com/user-attachments/assets/2a82b4e2-17c1-4fe7-8e1a-dd4c431c425f)
@@ -54,7 +66,7 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 - The HCP also uses **functional MRI** (fMRI) to examine how different brain regions communicate in real-time. fMRI captures which areas of the brain "light up" simultaneously, showing that they are likely working together during specific cognitive processes. This synchronisation, known as **functional connectivity**, reveals networks involved in various mental states, like attention, memory, and emotion. 
 - Unlike dMRI, which maps physical structure, fMRI is focused on <u>activity</u> within the brain. This technique observes blood flow changes, which is what reflects that neural activity, in response to tasks (such as memory exercises) or during rest. This approach reveals functional connections—how various areas synchronise during specific cognitive processes or mental states. 
 
-> 💡It’s like watching the brain’s “software” in action! showing which regions communicate to perform tasks or respond to external stimuli.
+> It’s like watching the brain’s “software” in action! showing which regions communicate to perform tasks or respond to external stimuli💡
 
 <div align="center">
 
@@ -68,6 +80,9 @@ Together, these imaging techniques provide a pretty comprehensive map of the bra
 
 ## Data Collection
 _How does the HCP collect and train its data?_
+
+![essay-white-matter-fibers-hcp-dataset-red-corpus-callosum jpg copy](https://github.com/user-attachments/assets/63535bf8-694c-4b52-bcd8-75ee1ccdc594)
+
 </div>
 
 The HCP's (arguably) most incredible strength is its vast, diverse, and meticulously organised data collection, which has become a valuable resource for researchers around the world. By openly sharing its data, the HCP creates an environment of collaboration--enabling discoveries that extend well beyond its original objectives.
@@ -78,7 +93,7 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 - The HCP recruited a large cohort of healthy adult participants, aiming for diversity in age, sex, and other demographic factors (i.e. socioeconomic, handedness, race, etc.) to create a representative dataset. Most participants were between 22 and 35 years old to establish a baseline of healthy adult brain connectivity.
 - Participants volunteered for the project and gave informed consent, agreeing to undergo multiple imaging sessions, complete cognitive tests, and provide other data over the study period.
 
-
+> ### Data Processing
 `The HCP gathers its data from the following information...`
 - **Neuroimaging Data**: The core of HCP data collection which we went over above (dMRI + fMRI). 
 - **Cognitive Data**: Alongside brain imaging, the HCP collects data on each participant’s cognitive abilities and behaviour to understand how brain structure and function relate to individual differences in thinking and personality. Some of these tests include:
@@ -101,7 +116,6 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 - **Personality and Behaviour**: The HCP also includes self-reported surveys on personality traits, emotional states, and lifestyle factors (i.e. sleep, exercise, diet, substance use), providing insight into how brain connectivity might correlate with personality and behavioural tendencies.
 - **Genetic Data**: In some cases, the HCP collected genetic information from participants. This data allows researchers to study potential links between genetic variations, heritability and brain connectivity--how might genetics influence brain structure and function?
 
-> ### Data Processing
 - Each participant undergoes several imaging sessions, ensuring that high-quality, high-resolution data is collected. The sessions can take several hours, and participants are often scanned multiple times to increase reliability.
   - **Task-Based fMRI**: During fMRI scans, participants perform specific cognitive tasks such as the ones listed above. These tasks activate different brain networks, helping researchers understand which areas of the brain work together for different functions.
   - **Resting-State fMRI**: Participants are also scanned at rest (with no specific task), which reveals the brain’s default functional networks. Resting-state fMRI is important for mapping _intrinsic_ connectivity patterns that represent the brain’s baseline functional organisation.
@@ -122,12 +136,10 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 
 - Magnetic field inhomogeneities (lack of uniformity) can distort images, especially in fMRI and dMRI. **Field maps** measure these inhomogeneities and are used to correct distortions during preprocessing.
 - **Gradient nonlinearity** correction adjusts for other distortions made by scans, ensuring that the images are spatially accurate.
-- **Signal-to-Noise Ratio (SNR)** thresholds are often set to ensure sufficient image quality. Data with an SNR below a certain level may be flagged for review or discarded.
-- MRI data can also be affected by scanner noise or physiological artifacts (like heartbeat or breathing). Techniques like **Independent Component Analysis (ICA)** are used in fMRI preprocessing to identify and remove noise components that don’t correspond to brain activity.
+- MRI data can also be affected by scanner noise or physiological artifacts (like heartbeat or breathing). Techniques like **Signal-to-Noise Ratio (SNR)** and **Independent Component Analysis (ICA)** are used in fMRI preprocessing to identify and remove noise components that don’t correspond to brain activity. In SNR, the "signal" is the message or data we want to focus on and the "noise" is the unwanted disruptions which can include thermal noise and interference. Data with an SNR below a certain level may be flagged for review or discarded.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/86db68f6-7df8-4fd3-98d7-5c4256a312ca" width="400">
-  <img src="https://github.com/user-attachments/assets/d594d950-9edd-4d25-8b74-b24b97cefce1" width="400">
+  <img src="https://github.com/user-attachments/assets/56359987-064c-4333-b7a3-fefd1b3b5dc7" width="800">
 
 </div>
 
