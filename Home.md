@@ -9,19 +9,13 @@
 
 The Human Brain Project (HBP) is a groundbreaking, interdisciplinary research initiative funded by the European Union, launched in 2013, with participants from over 20 European countries, including France, Germany, Switzerland, and Spain. The HBP's ambitious objective is to simulate the human brain at multiple levels of detail, from individual molecular interactions to complex neural networks, ultimately creating a "virtual brain" model that accurately reflects both the complexities and efficiencies of the human brain. 
 
-The HBP "aims to gain deeper understanding into brain organisation and function/dysfunction and how this is related to brain structure" -> aim of developing new therapies and providing input for the design of new artificial neural networks. 
+The HBP aims to gain deeper understanding into brain organisation and how it functions/dysfunctions in relation to brain structure. In doing so, HBP has revolutionary potential--from developing new therapies to providing input for the design of new artificial neural networks. 
 
 <br>
 <p align="center">
 <img src="https://github.com/user-attachments/assets/8f19d46c-f519-427a-b388-af34857fd2a9" alt="unnamed" width="400>" />
-<img src="https://github.com/user-attachments/assets/081b647b-ee4f-4cde-a921-71140d13496d" alt="unnamed" width="400>" />
-    
-
+<img src="https://github.com/user-attachments/assets/081b647b-ee4f-4cde-a921-71140d13496d" alt="unnamed" width="400>" />   
 </p>
-
-
-
-
 </div>
 
 
