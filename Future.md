@@ -1,1 +1,3 @@
-# Potential and Future
+# Implications
+
+# Thoughts for the future...
