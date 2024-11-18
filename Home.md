@@ -1,6 +1,9 @@
 # The Human Brain Project (HBP)
 
-🏠 [Home](Home) | 📖 [About](About) | 💼 [Applications](Applications) | 📞 [Future](Potential & Future) | ❓ [FAQ](FAQ)
+<code><a href="Home">Home</a></code> |<code><a href="About">About</a></code>|<code> <a href="Applications">Applications</a></code>|<code> <a href="Future">Potential & Future</a></code>|<code> <a href="FAQ">FAQ</a></code>
+
+
+
 
 ---
 
