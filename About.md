@@ -53,7 +53,12 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 - Unlike dMRI, which maps physical structure, fMRI is focused on <u>activity</u> within the brain. This technique observes blood flow changes, which is what reflects that neural activity, in response to tasks (such as memory exercises) or during rest. This approach reveals functional connections—how various areas synchronise during specific cognitive processes or mental states. 
 
 > 💡It’s like watching the brain’s “software” in action! showing which regions communicate to perform tasks or respond to external stimuli.
- 
+
+<div align="center">
+
+![812064135b8141d48e1881dd6c7900e5 png copy](https://github.com/user-attachments/assets/c2d37614-899b-4c17-9419-3c95d7f0c16b)
+
+</div>
 Together, these imaging techniques provide a pretty comprehensive map of the brain's structure and function, giving us a view of both the "hardware" (the structural pathways) and the "software" (the active networks) of brain connectivity. By combining dMRI and fMRI, the HCP can capture the brain’s physical connections and the functional dynamics that emerge from those connections! (cool, right?)
 
 <div align="center">
