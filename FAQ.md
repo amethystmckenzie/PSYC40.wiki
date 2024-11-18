@@ -2,6 +2,9 @@
 
 # FAQs
 
+<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="FAQ">FAQ</a></code>
+
+
 _For convenience, I've included some Frequently Asked Questions (FAQs) about the **Human Connectome Project (HCP)**. You can find the information to these questions throughout this site but if you want a quick recap here you go!_
 
 </div>
