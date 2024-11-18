@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Future</a></code> | <code><a href="FAQ">FAQ</a></code>
+<code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="FAQ">FAQ</a></code>
 <br><br>
 
 The **Human Connectome Project (HCP)** is a groundbreaking research initiative launched in 2009 and funded by the National Institutes of Health (NIH) in the U.S. The mission? To map out the entire network of connections in the human brain—the **"connectome"**—to understand how different areas work together to shape behaviour and cognition. Through imaging and data analysis, the HCP is putting together a detailed map of both structural and functional connections, showing us how the brain’s “wiring” really works!
