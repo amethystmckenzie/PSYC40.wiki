@@ -79,7 +79,7 @@ Some of these projects are still on-going so I'll just describe how they are usi
 </div>
 
 > ### The Epilepsy Connectome Project (ECP)
-- ([ECP](https://www.humanconnectome.org/study/epilepsy-connectome-project)) aims to understand why some epilepsy patients respond well to anticonvulsant therapy, while others experience uncontrolled seizures and progressive brain dysfunction. Focusing on temporal lobe epilepsy (TLE), the most common form in adults, the project employs advanced imaging techniques (that we discussed..remember..) to map structural and functional brain connections. By analysing these connections, researchers can identify patterns associated with seizure control and cognitive decline, leading to improved treatments for refractory epilepsy! (my thesis research is actually related to this).
+- ([ECP](https://www.humanconnectome.org/study/epilepsy-connectome-project)) aims to understand why some epilepsy patients respond well to anticonvulsant therapy, while others experience uncontrolled seizures and progressive brain dysfunction. Focusing on temporal lobe epilepsy (TLE), the most common form in adults, the project employs advanced imaging techniques (that we discussed..remember..) to map structural and functional brain connections. By analysing these connections, researchers can identify patterns associated with seizure control and cognitive decline, leading to improved treatments for epilepsy! (my thesis research is actually related to this).
 
 <div align="center">
 
