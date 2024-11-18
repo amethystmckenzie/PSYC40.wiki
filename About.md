@@ -116,32 +116,16 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 `What else can help preserve the quality of collected data?`
 - Software tools like [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/) (FMRIB Software Library), [SPM](https://www.fil.ion.ucl.ac.uk/spm/) (Statistical Parametric Mapping), and the HCP-specific [HCP Pipelines](https://www.humanconnectome.org/software/hcp-mr-pipelines) are often used to preprocess raw MRI data. 
   - These pipelines apply standardised steps such as motion correction, brain extraction (skull-stripping), normalisation to standard brain templates, and smoothing (which we should be somewhat familiar with now after project 2!)
-  - Data is often transformed to fit a standardised template, such as the **MNI (Montreal Neurological Institute) template** (viewed below), to align brain structures across participants. This standardisation allows for easier comparison and group analysis.
-
-<div align="center">
-
-<img src="https://github.com/user-attachments/assets/4be205cc-418e-436a-b752-1e19de786b82" width="800">
-
-</div>
+  - Data is often transformed to fit a standardised template, such as the **MNI (Montreal Neurological Institute) template**, to align brain structures across participants. This standardisation allows for easier comparison and group analysis.
 
 - Magnetic field inhomogeneities (lack of uniformity) can distort images, especially in fMRI and dMRI. **Field maps** measure these inhomogeneities and are used to correct distortions during preprocessing.
-
 - **Gradient nonlinearity** correction adjusts for other distortions made by scans, ensuring that the images are spatially accurate.
-
 - **Signal-to-Noise Ratio (SNR)** thresholds are often set to ensure sufficient image quality. Data with an SNR below a certain level may be flagged for review or discarded.
-
-<div align="center">
-
-<img src="https://github.com/user-attachments/assets/48661f68-2eb1-40fe-9c29-339bfa7adf03" width="800">
-
-</div>
-
-
 - MRI data can also be affected by scanner noise or physiological artifacts (like heartbeat or breathing). Techniques like **Independent Component Analysis (ICA)** are used in fMRI preprocessing to identify and remove noise components that don’t correspond to brain activity.
 
 <div align="center">
-
-<img src="https://github.com/user-attachments/assets/d594d950-9edd-4d25-8b74-b24b97cefce1" width="800">
+  <img src="https://github.com/user-attachments/assets/86db68f6-7df8-4fd3-98d7-5c4256a312ca" width="400">
+  <img src="https://github.com/user-attachments/assets/d594d950-9edd-4d25-8b74-b24b97cefce1" width="400">
 
 </div>
 
