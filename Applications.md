@@ -5,36 +5,48 @@
 <code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Potential</a></code> | <code><a href="FAQ">FAQ</a></code>
 <br><br>
 
+![5919_cd755a6c6b699f3262bcc2aa46ab507e](https://github.com/user-attachments/assets/f4ab9b59-031c-4842-b8e6-2cffc34b1365)
+
 There's so many applications of HCP that it's hard to know where to start. So, I'll begin with my favourite:
 
-</div>
-<br>
-<div align="center">
-
-## The Modelling of the Fruit Fly Brain
-
-_first of all...look how completely beautiful this is?_ 
-
-<img src="https://github.com/user-attachments/assets/727187f9-b7ae-45e7-88ab-2673a44f1029" width="600">
-
-
-
-
-
-
-</div>
+<br> --
 
 ## Understanding and Diagnosing Neurological and Psychiatric Disorders
 
+</div>
+
+Four HCP [studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8727513/) have used the imaging, behavioural and cognitive data (explored in 'About') to map the neural networks that contribute to emotional disorders and early psychosis. These are: “**Dimensional connectomics of anxious misery” (HCP-DAM)**, **“Human connectome Project for disordered emotional states” (HCP-DES)**, **“Perturbation of the treatment resistant depression connectome by fast-acting therapies” (HCP-MDD)**, and  **“Connectomes related to anxiety and depression in adolescents” (HCP-ADA)**. The goal of all four projects is to uncover the underlying neural connectivity patterns associated with these disorders, enabling earlier diagnosis, more personalised treatment approaches, and preventive mental health care by identifying at-risk individuals before symptoms fully manifest. Together, these projects have helped us discover the following: 
+
+> ### Reduced default mode network (DMN) connectivity 
+- Reduced connectivity in the DMN might characterise a biotype of major depressive disorder (MDD). If you need a refresher, the DMN is a network of brain regions that are active when we are at rest and not focused on the outside world (i.e. daydreaming, self-reflection, recalling memories). HCP-DES researches found that functional connectivity between the core posterior to anterior connection of the DMN was significantly reduced in MDD. Reduced connectivity has also been implicated in poorer remission on antidepressants and in more persistent depression. This weakened connectivity may underlie difficulties in emotional regulation and contribute to prolonged periods of sadness or emotional instability in depressive episodes.
+
+> ### Impairments of reward circuits in depressed and anxious adolescents predict symptom trajectories
+- A longitudinal study by HCP-ADA researchers found that depressed-anxious adolescents had reduced nucleus accumbens volume and activation and that this reduced volume predicted an increase in depressive symptoms over 6 months. Because the nucleus accumbens is really important for reward and motivation (receiving projections from the VTA pathway that regulates dopamine), this makes a lot of sense. 
+
+> I seriously recommend reading the rest of this [study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8727513/)! It's super interesting and covers a lot of stuff they were able to accomplish (and in more detail)💡
+
+***
+> ### Data-driven, connectome-wide analysis identifies psychosis-specific brain correlates of fear and anxiety
+Another HCP [study](https://www.nature.com/articles/s41380-024-02512-w#Sec19) on early psychosis identified a novel psychosis-specific connectivity pattern involving the amygdala, hippocampus, and ventromedial prefrontal cortex (VMPFC), linked to symptoms of fear and anxiety. The VMPFC plays a key role in regulating fear and anxiety, and it is critical for fear extinction—the process of learning to distinguish between safe and threatening contexts. In healthy individuals, stronger connectivity between the hippocampus and VMPFC is associated with better recall of fear extinction, allowing for adaptive emotional responses. However, this study found that individuals with psychosis exhibit heightened resting-state connectivity within this fear and anxiety network, particularly between the amygdala/hippocampus and VMPFC. This aligns with previous research indicating that, in psychosis, baseline limbic responses are often heightened even in neutral or safe conditions, reflecting an overactive fear and anxiety network. These findings suggest that altered connectivity in this network may contribute to persistent fear and anxiety symptoms in psychosis, impacting the ability to accurately assess safety in one’s environment.
+
+> ### Two neurostructural subtypes: results of machine learning on brain images from 4,291 individuals with schizophrenia
+- In this [study](https://www.medrxiv.org/content/10.1101/2023.10.11.23296862v1), a machine learning algorithm applied to MRI data from 4,000+ individuals with schizophrenia revealed two distinct neurostructural subtypes, each characterised by unique patterns of neuropathological progression. These subtypes were consistent across different sample groups and illness stages, unaffected by factors like ethnicity and socioeconomic status. 
+  - Subtype 1 of schizophrenia is marked by early damage mainly in the brain's outer layer, particularly in areas involved in language and emotional awareness like Broca’s area and the fronto-insular cortex. This subtype also shows changes in the brain's overall structure and an increase in the size of the striatum. 
+  - Subtype 2, on the other hand, starts with early damage in deeper brain regions, beginning in the hippocampus and affecting areas like the amygdala, thalamus, brain stem, and striatum. As the disease progresses, these two subtypes show different symptom patterns: subtype 1 sees a steady increase in negative and depression-related symptoms, while positive symptoms (like hallucinations or delusions) decrease less than they do in subtype 2. This suggests that schizophrenia may follow multiple biological pathways, each leading to a different set of symptoms and progression patterns.
+
+
+You can find all other HCP studies related to human diseases [here](https://www.humanconnectome.org/disease-studies). It was difficult for me to choose only these 4 but I can't go through them all so trust me...it's worth looking into!
+
 ## Studying Brain Development and Aging
 
-## Exploring the Neural Basis of Cognition and Behaviour
-
-## Advancing Brain-Machine Interfaces and Neuroprosthetics
+## Advancing Research in Neurological Conditions
 
 ## Enhancing Precision Medicine
 
-# Implications of HCP / Educational and Training Resources
+
+# Implications of HCP 
+
+/ Educational and Training Resources
 
 > Open-Access Repository
 A defining feature of the HCP is its commitment to open science through its open-access data repository. The project has made its entire dataset publicly available, allowing researchers, clinicians, and educators from around the world to access and analyze the data. This approach has several significant benefits:
