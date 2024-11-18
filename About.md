@@ -24,7 +24,7 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 </div>
 
 > ### **Structural MRI**
-- The HCP uses high-resolution T1-weighted and T2-weighted scans, which are typically used to obtain clear images of brain anatomy. These sequences help map gray matter, white matter, and cerebrospinal fluid regions. Standardised structural MRI sequences ensure consistency in spatial resolution, contrast, and signal-to-noise ratio.
+- The HCP uses high-resolution T1-weighted (1) and T2-weighted scans (2), which are typically used to obtain clear images of brain anatomy. These sequences help map gray matter, white matter, and cerebrospinal fluid regions. Standardised structural MRI sequences ensure consistency in spatial resolution, contrast, and signal-to-noise ratio.
 
 <div align="center">
 
@@ -32,15 +32,20 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 
 </div>
 
-> ### **Diffusion MRI **
+> ### **Diffusion MRI**
 
 - The HCP uses **diffusion MRI** (dMRI) to trace physical connections in the brain, capturing the pathways along which information travels. This technique allows researchers to visualise the "wiring" of the brain, showing how different regions are linked via white matter tracts.
 
 - dMRI is a non-invasive neuroimaging technique that utilises the movement (or "diffusion") of water molecules within tissues to generate images. Water molecules in the brain move along pathways in predictable ways (depending on the tissue’s structure). By measuring how water diffuses, dMRI gives us insight into the brain’s microstructural properties.
 
+![Image-of-Diffusion-weighted-imaging-DWI-of-the-brain jpg copy](https://github.com/user-attachments/assets/338b83bd-3c7d-4e5d-9d13-c4816b1f338a)
+
+
 - dMRI reveals the microstructural organization of brain tissues, including the density, integrity, and direction of white matter tracts.By tracing these white matter pathways, researchers can create a map of the brain’s structural connectome. This "wiring diagram" illustrates how different areas are connected, providing a foundation for understanding how signals travel and how brain architecture relates to function.
 
 - DTI is a specific type of dMRI. It is the most common and foundational dMRI technique, using a mathematical model (a "tensor") to represent the directional movement of water molecules. 
+
+
 
 > ### **Functional MRI**
 
@@ -89,4 +94,3 @@ The HCP's (arguably) most incredible strength is its vast, diverse, and meticulo
 - **Genetic Data**: In some cases, the HCP collected genetic information from participants. This data allows researchers to study potential links between genetic variations, heritability and brain connectivity--how might genetics influence brain structure and function?
 
 
-</div>
