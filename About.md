@@ -56,7 +56,7 @@ _One of the most fascinating parts of the HCP is its focus on mapping both struc
 <img src="https://github.com/user-attachments/assets/338b83bd-3c7d-4e5d-9d13-c4816b1f338a" width="800">
 </div>
 
-- dMRI reveals the microstructural organization of brain tissues, including the density, integrity, and direction of white matter tracts.By tracing these white matter pathways, researchers can create a map of the brain’s structural connectome. This "wiring diagram" illustrates how different areas are connected, providing a foundation for understanding how signals travel and how brain architecture relates to function.
+- dMRI reveals the microstructural organisation of brain tissues, including the density, integrity, and direction of white matter tracts.By tracing these white matter pathways, researchers can create a map of the brain’s structural connectome. This "wiring diagram" illustrates how different areas are connected, providing a foundation for understanding how signals travel and how brain architecture relates to function.
 
 - DTI is a specific type of dMRI. It is the most common and foundational dMRI technique, using a mathematical model (a "tensor") to represent the directional movement of water molecules. 
 
