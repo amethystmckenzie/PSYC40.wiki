@@ -13,8 +13,10 @@ _As Professor Granger quoted our first day of class:_
 
 [Mapping the Connectome](#mapping-the-connectome-structural-and-functional-networks)
 
+
 [Data Collection](#data-collection)
 ***
+
 
 ![Picture 13](https://github.com/user-attachments/assets/2a82b4e2-17c1-4fe7-8e1a-dd4c431c425f)
 
