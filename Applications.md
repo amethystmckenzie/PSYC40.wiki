@@ -104,7 +104,7 @@ This [study](https://www.nature.com/articles/s41582-021-00529-1) gives a lot of 
 
 <br>
 
-- The HCP has mapped the brain connectivity of healthy young adults, which is why it has this reference for 'normal' brain function. I wonder if this will ever truly be a representative enough to act as a reliable control though? (what determines 'normal'?). Just something to think about!
+- The HCP has mapped the brain connectivity of healthy young adults, which is why it has this reference for 'normal' brain function. I wonder if this will ever truly be representative enough to act as a reliable control though? (what determines 'normal'?). Just something to think about!
 
 <div align="center">
 
