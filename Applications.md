@@ -61,19 +61,19 @@ Some of these projects are still on-going so I'll just describe how they are usi
 </div>
 
 > ### The Epilepsy Connectome Project (ECP)
-([ECP](https://www.humanconnectome.org/study/epilepsy-connectome-project)) aims to understand why some epilepsy patients respond well to anticonvulsant therapy, while others experience uncontrolled seizures and progressive brain dysfunction. Focusing on temporal lobe epilepsy (TLE), the most common form in adults, the project employs advanced imaging techniques (that we discussed..remember..) to map structural and functional brain connections. By analysing these connections, researchers can identify patterns associated with seizure control and cognitive decline, leading to improved treatments for refractory epilepsy! (My thesis research is actually related to this).
+- ([ECP](https://www.humanconnectome.org/study/epilepsy-connectome-project)) aims to understand why some epilepsy patients respond well to anticonvulsant therapy, while others experience uncontrolled seizures and progressive brain dysfunction. Focusing on temporal lobe epilepsy (TLE), the most common form in adults, the project employs advanced imaging techniques (that we discussed..remember..) to map structural and functional brain connections. By analysing these connections, researchers can identify patterns associated with seizure control and cognitive decline, leading to improved treatments for refractory epilepsy! (my thesis research is actually related to this).
 
 <div align="center">
 
 This [study](https://www.nature.com/articles/srep23153) gives a lot of great specifics 
 
-<img src="https://github.com/user-attachments/assets/713eef18-0565-4a0f-91c7-ce913f5037b9" width="800">
+<img src="https://github.com/user-attachments/assets/713eef18-0565-4a0f-91c7-ce913f5037b9" width="700">
 
 </div>
 
 > ### Alzheimer's Disease Connectome Project (ADCP)
 
-The [ADCP](https://www.humanconnectome.org/study/alzheimers-disease-connectome-project) collects data from participants ranging from cognitively healthy individuals to those with Alzheimer's-related dementia. The goal is to develop technology to accurately stage Alzheimer's disease across its full progression on an individual basis--which is revolutionary! By applying the HCP data collection protocols, the project has created detailed maps of brain connectivity changes associated with Alzheimer's, enhancing understanding of disease mechanisms and aiding in early diagnosis and intervention strategies. 
+- The [ADCP](https://www.humanconnectome.org/study/alzheimers-disease-connectome-project) collects data from participants ranging from cognitively healthy individuals to those with Alzheimer's-related dementia. The goal is to develop technology to accurately stage Alzheimer's disease across its full progression on an individual basis--which is revolutionary! By applying the HCP data collection protocols, the project has created detailed maps of brain connectivity changes associated with Alzheimer's, improving our understanding of disease mechanisms and  early diagnosis/intervention strategies. 
 
 <div align="center">
 
@@ -81,18 +81,14 @@ This [study](https://www.nature.com/articles/s41582-021-00529-1) gives a lot of 
 
 <img src="https://github.com/user-attachments/assets/cf82415f-c5ef-4c64-8a70-601146bc9898" width="400">
 <img src="https://github.com/user-attachments/assets/41b82b78-d495-4b77-855c-b07fcf5491f8" width="400">
+
+
+# Open-Access Repository
+_A powerful educational and training resource_
 </div>
 
+A defining feature of the HCP is its commitment to accessible science through its open-access data repository. The project has made its <u>entire</u> dataset publicly available, allowing researchers, clinicians, educators (and me and you!) to access and analyse their data. 
 
+This is such a great move because it facilitates collaboration across disciplines and institutions. Not only is this fantastic for science (because it increases the opportunity of discovery) but it leads to cross-disciplinary studies that will only enrich the field. Computer science truly becomes a tool to improve our pursuit in treating the human condition. By applying new methods and technologies to the dataset, researchers can uncover patterns and insights beyond the HCP’s original scope. 
 
-
-# Implications of HCP 
-
-/ Educational and Training Resources
-
-> Open-Access Repository
-A defining feature of the HCP is its commitment to open science through its open-access data repository. The project has made its entire dataset publicly available, allowing researchers, clinicians, and educators from around the world to access and analyze the data. This approach has several significant benefits:
-
-By making the data freely accessible, the HCP facilitates collaboration across disciplines and institutions. Neuroscientists, data scientists, psychologists, and other researchers can access the same dataset, leading to cross-disciplinary studies that enrich the field.
-Enabling New Discoveries: The open-access model allows researchers to use HCP data in ways that were not initially envisioned. By applying new methods and technologies to the dataset, researchers can uncover patterns and insights beyond the HCP’s original scope, leading to novel discoveries and applications.
-Educational and Training Resource: The HCP’s data is also used in academic settings to teach students about neuroimaging, data analysis, and neuroscience research. This gives students and early-career scientists hands-on experience with high-quality data, preparing them for future research.
+The HCP’s data is also used in academic settings to teach students about neuroimaging, data analysis, and neuroscience research. This gives students and early-career scientists hands-on experience with high-quality data, preparing them for a bright future of research--so thank you HCP :)
