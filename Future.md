@@ -1,3 +1,1 @@
-# Implications
-
-# Thoughts for the future...
+# The Future of HCP
