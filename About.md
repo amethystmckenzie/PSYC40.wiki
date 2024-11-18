@@ -1,4 +1,6 @@
+
 # About
+
 The **Human Brain Project (HBP)** aims to create models and simulations that closely mimic the architecture and functions of the human brain. This initiative integrates cutting-edge neuroscience, computer science, and artificial intelligence to build computational systems inspired by the complex workings of neural networks.
 
 ### Neuromorphic Computing: Emulating Neural Architecture
