@@ -13,16 +13,26 @@ _As Professor Granger quoted our first day of class:_
 
 [Mapping the Connectome](#mapping-the-connectome-structural-and-functional-networks)
 
-[Data Collection and Accessibility](#data-collection-and-accessibility)
+[Data Collection](#data-collection)
 ***
+
+![Picture 13](https://github.com/user-attachments/assets/2a82b4e2-17c1-4fe7-8e1a-dd4c431c425f)
 
 
 ## Mapping the Connectome: Structural and Functional Networks
+_One of the most fascinating parts of the HCP is its focus on mapping both structural and functional networks within the brain...but how does it do this?_
 </div>
 
-One of the most fascinating parts of the HCP is its focus on mapping both structural and functional networks within the brain...how does it do this?
+> ### **Structural MRI**
+- The HCP uses high-resolution T1-weighted and T2-weighted scans, which are typically used to obtain clear images of brain anatomy. These sequences help map gray matter, white matter, and cerebrospinal fluid regions. Standardised structural MRI sequences ensure consistency in spatial resolution, contrast, and signal-to-noise ratio.
 
-> ### **Diffusion MRI**
+<div align="center">
+
+![t1t2flairbrain jpg copy](https://github.com/user-attachments/assets/a91f56dc-56e8-470f-be25-f078024cb691)
+
+</div>
+
+> ### **Diffusion MRI **
 
 - The HCP uses **diffusion MRI** (dMRI) to trace physical connections in the brain, capturing the pathways along which information travels. This technique allows researchers to visualise the "wiring" of the brain, showing how different regions are linked via white matter tracts.
 
@@ -30,17 +40,53 @@ One of the most fascinating parts of the HCP is its focus on mapping both struct
 
 - dMRI reveals the microstructural organization of brain tissues, including the density, integrity, and direction of white matter tracts.By tracing these white matter pathways, researchers can create a map of the brain’s structural connectome. This "wiring diagram" illustrates how different areas are connected, providing a foundation for understanding how signals travel and how brain architecture relates to function.
 
+- DTI is a specific type of dMRI. It is the most common and foundational dMRI technique, using a mathematical model (a "tensor") to represent the directional movement of water molecules. 
+
 > ### **Functional MRI**
 
 - The HCP also uses **functional MRI** (fMRI) to examine how different brain regions communicate in real-time. fMRI captures which areas of the brain "light up" simultaneously, showing that they are likely working together during specific cognitive processes. This synchronisation, known as **functional connectivity**, reveals networks involved in various mental states, like attention, memory, and emotion. 
 - Unlike dMRI, which maps physical structure, fMRI is focused on <u>activity</u> within the brain. This technique observes blood flow changes, which is what reflects that neural activity, in response to tasks (such as memory exercises) or during rest. This approach reveals functional connections—how various areas synchronise during specific cognitive processes or mental states. 
 
-> >💡It’s like watching the brain’s “software” in action! showing which regions communicate to perform tasks or respond to external stimuli.
+> 💡It’s like watching the brain’s “software” in action! showing which regions communicate to perform tasks or respond to external stimuli.
  
 Together, these imaging techniques provide a pretty comprehensive map of the brain's structure and function, giving us a view of both the "hardware" (the structural pathways) and the "software" (the active networks) of brain connectivity. By combining dMRI and fMRI, the HCP can capture the brain’s physical connections and the functional dynamics that emerge from those connections! (cool, right?)
 
 <div align="center">
 
-### Data Collection and Accessibility
+## Data Collection
+_How does the HCP collect and train its data?_
+</div>
+
+The HCP's (arguably) most incredible strength is its vast, diverse, and meticulously organised data collection, which has become a valuable resource for researchers around the world. By openly sharing its data, the HCP creates an environment of collaboration--enabling discoveries that extend well beyond its original objectives.
+
+> ### Extensive Participant Data
+
+`The HCP collects its data through a carefully controlled process involving hundreds of voluntary participants.`
+- The HCP recruited a large cohort of healthy adult participants, aiming for diversity in age, sex, and other demographic factors (i.e. socioeconomic, handedness, race, etc.) to create a representative dataset. Most participants were between 22 and 35 years old to establish a baseline of healthy adult brain connectivity.
+- Participants volunteered for the project and gave informed consent, agreeing to undergo multiple imaging sessions, complete cognitive tests, and provide other data over the study period.
+
+
+`The HCP gathers its data from the following information...`
+- **Neuroimaging Data**: The core of HCP data collection which we went over above (dMRI + fMRI). 
+- **Cognitive Data**: Alongside brain imaging, the HCP collects data on each participant’s cognitive abilities and behaviour to understand how brain structure and function relate to individual differences in thinking and personality. Some of these tests include:
+  - **Memory**: Participants are asked to remember sequences or items over short periods. 
+    - verbal memory (e.g., recalling words or stories)
+    - visual memory tasks (e.g., remembering images or spatial arrangements)
+
+  - **Attention**: Participants might complete tasks that require sustained focus over time or selective attention tasks where they respond to specific stimuli while ignoring distractions. 
+    - Continuous performance tasks (CPT) 
+  
+  - **Language**: Language assessments can include tests like reading comprehension or verbal fluency tasks, where participants must generate as many words as possible in a given category within a short timeframe. 
+  
+  - **Executive Function**: Executive function tests assess skills like problem-solving, decision-making, and impulse control. 
+    - The Stroop Task (measuring response inhibition and cognitive flexibility)
+    - Task-switching tests (measuring ability to switch between different mental tasks or rules)
+
+  - **Processing Speed**: Tasks that measure processing speed evaluate how quickly participants can perceive and react to information. 
+    - Participants might complete timed tasks where they match symbols or recognise patterns.
+
+- **Personality and Behaviour**: The HCP also includes self-reported surveys on personality traits, emotional states, and lifestyle factors (i.e. sleep, exercise, diet, substance use), providing insight into how brain connectivity might correlate with personality and behavioural tendencies.
+- **Genetic Data**: In some cases, the HCP collected genetic information from participants. This data allows researchers to study potential links between genetic variations, heritability and brain connectivity--how might genetics influence brain structure and function?
+
 
 </div>
