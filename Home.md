@@ -11,7 +11,6 @@ The **Human Connectome Project (HCP)** is a groundbreaking research initiative l
 
 The HCP ultimately aims to gain deeper understanding into how the brain is organised and how its structure affects what it can (and can’t) do. In doing so, HCP has revolutionary potential--from diagnosing/treating mental health issues and neurological diseases to providing intricate models of brain development and aging. 
 
-<br>
 <p align="center">
 <img src="https://github.com/user-attachments/assets/081b647b-ee4f-4cde-a921-71140d13496d" alt="unnamed" width="800>"/>   
 </p>
