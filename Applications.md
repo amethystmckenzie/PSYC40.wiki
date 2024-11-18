@@ -8,11 +8,13 @@
 
 **Contents of Page**
 
-[Understanding and Diagnosing Neurological and Psychiatric Disorders](#understanding-and-diagnosing-neurological-and-psychiatric-disorders)
+[Understanding and Diagnosing Neurological and Psychiatric Disorders:](#understanding-and-diagnosing-neurological-and-psychiatric-disorders)
   
 [Reduced DMN connectivity](#Reduced-default-mode-network-DMN-connectivity) [Reward Impairments in MDD](#Impairments-of-reward-circuits-in-depressed-and-anxious-adolescents-predict-symptom-trajectories)
 [Early Psychosis](#Data-driven-connectome-wide-analysis-identifies-psychosis-specific-brain-correlates-of-fear-and-anxiety)
 [SCZ Subtypes](#Two-neurostructural-subtypes-results-of-machine-learning-on-brain-images-from-4291-individuals-with-schizophrenia)
+
+--
 
 [Studying Brain Development and Aging](#Studying-Brain-Development-and-Aging)
 
