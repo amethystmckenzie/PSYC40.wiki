@@ -2,7 +2,6 @@
   
 # About The Human Connectome Project
 
-<div align="center">
 <code><a href="Home">Home</a></code> | <code><a href="About">About</a></code> | <code><a href="Applications">Applications</a></code> | <code><a href="Future">Potential</a></code> | <code><a href="FAQ">FAQ</a></code>
 <br><br>
 
@@ -31,8 +30,6 @@ _As Professor Granger quoted our first day of class:_
   [Data Quality Control](#data-quality-control)
 
 ***
-
-
 
 ![Picture 13](https://github.com/user-attachments/assets/2a82b4e2-17c1-4fe7-8e1a-dd4c431c425f)
 
